@@ -8,7 +8,8 @@
   const projects = {
     '0': ['ppogum', '뽀금'], '6': ['doongdoong', '마이둥 on Desktop'],
     '5': ['opic-coach', 'OPIc Coach'], '4': ['nailo', 'NAILO'],
-    '2': ['salady', '샐러디'], '3': ['face-balance', 'Face Balance']
+    '2': ['salady', '샐러디'], '3': ['face-balance', 'Face Balance'],
+    '7': ['woori', '우리'], '8': ['english-widget', 'English Widget']
   };
   let root;
   try {
